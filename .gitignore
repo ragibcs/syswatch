@@ -1,0 +1,6 @@
+# Runtime output
+logs/
+
+# OS / editor junk
+.DS_Store
+*~
